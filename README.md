@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Tung Duy Khong 👋
 
-<!--
-**tungduykhong11/tungduykhong11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a developer interested in **Machine Learning, AI, and Data Science**.  
+I enjoy building practical projects around **computer vision, NLP, recommender systems, and data-driven applications**.
 
-Here are some ideas to get you started:
+## 🚀 Featured Projects
+- **Mamba_Ghost_Eggs** — State Space Model + GhostConv integration for egg quality detection
+- **RAG_FilmSearch_Newbie** — A beginner-friendly RAG-based film search project
+- **Downsiness** — A machine learning project focused on drowsiness detection
+- **Recommender-System-Tourism** — Tourism recommendation system
+- **Simple-Text-Generative-RNN-** — Text generation with recurrent neural networks
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+- Python
+- Jupyter Notebook
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Natural Language Processing
+- Recommender Systems
+- R
+- Shiny
+
+## 📫 Contact
+- GitHub: [@tungduykhong11](https://github.com/tungduykhong11)
+
+---
+> Building projects, learning every day, and improving step by step.
